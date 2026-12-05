@@ -19,8 +19,8 @@ and handed to the runtime's gorilla mode (Kp 4 / Kd 0).
 ## Results
 
 - Simulation (release MJCF with the identified HD1910 actuator, real-actuator mode): reached all fours in 12 of 12
-  falls (front, back, left, right; 3 seeds each), 11 on the first attempt.
+  falls (front, back, left, right; 3 seeds each), 9 of them on the first 7 s attempt.
 - Real M3.2: gets up from its back into gorilla in about 26 s end to end (bring-up, get-up, hand-off), repeatedly,
-  including automatically after being pushed over. Face-down on hardware is not yet confirmed.
+  including once automatically after being pushed over. Face-down on hardware is not yet confirmed.
 
 The released policies in this repository are not modified. Licence: as the M3 policies (see LICENSE).
